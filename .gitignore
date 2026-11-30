@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# 本地运行/调试配置
+.run/
+.vscode/
+.idea/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+vite.config.js.timestamp-*.mjs
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 根目录临时截图
+/510ed268-20dc-45a9-a3d1-c8a606afb462.png
+/65d8cdeb-846a-49a4-b00c-eaaeb5a4f47a.png
